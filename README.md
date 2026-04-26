@@ -1,0 +1,1 @@
+A professional **ATM Simulator** project that replicates essential banking ATM functionalities such as cash withdrawal, balance inquiry, deposit, and transaction history. Designed to demonstrate concepts of object-oriented programming, transaction management, and user-friendly interface development through an interactive banking simulation system.
